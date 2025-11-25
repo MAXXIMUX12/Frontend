@@ -1,45 +1,55 @@
-import Head from "next/head";
-import "../styles/profile.css";
+import "../styles/home.css";
 
-export default function Pag4() {
+export default function Home() {
   return (
-    <>
-      <Head>
-        <title>JaveTinder - Perfil</title>
-      </Head>
-
-      <div className="container">
-        <header className="header">
-          <h1 className="title">JaveTinder</h1>
-
-          <div className="header-icons">
-            <img src="/imgs/notificaciones.png" alt="notificaciones" className="icon" />
-            <img src="/imgs/ajustes.png" alt="ajustes" className="icon" />
+    <div className="page-bg">
+      <div className="app-shell">
+        <header className="app-header">
+          <img src="/imgs/javetinder.png" alt="JaveTinder logo" className="logo" />
+          <div className="header-controls">
+            <img src="/imgs/settings.png" alt="settings" className="small-icon" />
           </div>
         </header>
 
-        <main className="profile-card">
-          <div className="profile-info">
-            <h2>Nombre</h2>
-            <p className="subtitle">Información</p>
-          </div>
+        <main className="main-content">
+          <section className="card">
+            <div className="card-left">
+              <img src="/imgs/Usuario.jpg" alt="Usuario" className="profile-photo" />
+            </div>
 
-          <div className="profile-image"></div>
+            <div className="card-center">
+              <h2 className="name">Juan Manuel Ramirez</h2>
+              <p className="subtitle">Software Engineering and Computing</p>
 
-          <div className="description">
-            <p>...</p>
+              <div className="bio">
+                <p>
+                  I like girls, go partying every weekend and also drinking every weekend. I also like football.
+                </p>
+                <ul className="meta">
+                  <li><strong>Age:</strong> 19</li>
+                  <li><strong>Semester:</strong> 4th</li>
+                  <li><strong>Relationship:</strong> Short Term</li>
+                </ul>
+                <a className="show-more" href="#">Show more...</a>
+              </div>
+            </div>
+
+            <div className="card-right">
+              <div className="right-icons">
+                <button className="icon-btn"><img src="/imgs/notificaciones.png" alt="notificaciones" /></button>
+                <button className="icon-btn"><img src="/imgs/calendario.png" alt="calendario" /></button>
+                <button className="icon-btn"><img src="/imgs/chat.png" alt="chat" /></button>
+                <button className="icon-btn"><img src="/imgs/perfil.png" alt="perfil" /></button>
+              </div>
+            </div>
+          </section>
+
+          <div className="swipe-hint">
+            <span className="down-arrow">⌄</span>
+            <p>Swipe down for more</p>
           </div>
         </main>
-
-        <footer className="footer">
-          <div className="footer-icons">
-            <img src="/imgs/javetinder.png" className="icon" />
-            <img src="/imgs/calendario.png" className="icon" />
-            <img src="/imgs/chat.png" className="icon" />
-            <img src="/imgs/perfil.png" className="icon" />
-          </div>
-        </footer>
       </div>
-    </>
+    </div>
   );
 }
